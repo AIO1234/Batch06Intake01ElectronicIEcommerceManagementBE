@@ -1,0 +1,12 @@
+{
+    "UserManagement": true,
+    "Employee": true,
+    "ESeatBooking": true,
+    "RouteSchedule": true,
+    "Customer": true,
+    "Vehicle": true,
+    "ComplaintFeedback": true,
+    "Notification": true,
+    "Menu": true,
+    "Order": true
+}
